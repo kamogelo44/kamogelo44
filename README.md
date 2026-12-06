@@ -6,7 +6,7 @@ I'm a final-year BSc Information Technology (Software Engineering) student at Ed
 
 I work across **Java, Spring Boot, PHP, MySQL, and JavaScript**, with a growing focus on backend engineering, API design, and system architecture.
 
-- 🌍 Based in Bela-Bela, Limpopo, South Africa
+- 🌍 Based in South Africa
 - 🎓 BSc IT (Software Engineering) — Eduvos, expected 2027
 - 🔭 Currently building production-style backend systems with Java & Spring Boot
 - 🌱 Working through The Odin Project for frontend depth
